@@ -1,0 +1,39 @@
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.site-header {
+    max-width: 600px;
+    background-color: peachpuff;
+    margin: auto;
+}
+
+.global-nav {
+    display: flex;
+    list-style-type: none;
+}
+
+.nav-link {
+    padding: 10px;
+    display: block;
+}
+
+.wrapper {
+    max-width: 800px;
+    background-color: bisque;
+    margin: auto;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.main-content {
+    padding: 10px;
+}
+
+.sidebar {
+    background-color:darksalmon;
+    padding: 10px;
+}
